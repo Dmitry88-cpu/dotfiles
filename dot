@@ -19,7 +19,6 @@ esac
 
 typeset -a records editors
 link() { records+=(link "$1" "$2"); }
-profile() { records+=(profile "$1" "$2"); }
 editor() { editors+=("$2"); records+=(editor "$1" "$2"); }
 pref() { records+=(pref "$1" "$2" "$3" "$4"); }
 source ./config.zsh
@@ -49,7 +48,7 @@ if [[ $1 == plan || $1 == status ]]; then
       if has_bundle "$package" || grep -Fxq -- "${package:t}" <<< "$installed"; then echo "✓ $package"; else echo "Добавить: $package"; fi
     done
     echo "Расширения: $extensions"
-    echo 'Вручную: доступ GitHub и SSH, авторизация приложений, разрешения macOS, профиль Dotfiles в iTerm2'
+    echo 'Вручную: доступ GitHub и SSH, авторизация приложений, разрешения macOS'
   fi
   exit 0
 fi

@@ -9,7 +9,6 @@ link Cursor/keybindings.json 'Library/Application Support/Cursor/User/keybinding
 link Code/keybindings.json 'Library/Application Support/Code/User/keybindings.json'
 
 # Только при полной установке. Существующие settings.json сохраняются.
-profile iterm2/dotfiles.json 'Library/Application Support/iTerm2/DynamicProfiles/dotfiles.json'
 # Cursor устанавливается отдельно, пока токен Homebrew указывает на другое приложение.
 editor Cursor 'Cursor.app/Contents/Resources/app/bin/cursor'
 editor Code 'Visual Studio Code.app/Contents/Resources/app/bin/code'

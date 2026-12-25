@@ -196,7 +196,7 @@ def main(args):
                 else:
                     template = (ROOT / 'files' / first / 'settings.json.in').read_bytes()
                     plan_file(key, data=template.replace(b'@BREW@', prefix.encode()))
-        elif kind == 'link' or full:
+        elif kind == 'link':
             plan_file(second, source=first)
     gitfile = HOME / '.gitconfig'
     include = b'[include]\n\tpath = ~/.config/git/dotfiles\n'
