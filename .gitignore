@@ -5,5 +5,3 @@
 .env*
 .npmrc
 .ssh/
-__pycache__/
-*.pyc
