@@ -1,0 +1,27 @@
+typeset -U path
+export NVM_DIR="$HOME/.nvm"
+[[ -s "$NVM_DIR/nvm.sh" ]] && source "$NVM_DIR/nvm.sh"
+[[ -s "$NVM_DIR/bash_completion" ]] && source "$NVM_DIR/bash_completion"
+export SDKMAN_DIR="$HOME/.sdkman"
+[[ -s "$SDKMAN_DIR/bin/sdkman-init.sh" ]] && source "$SDKMAN_DIR/bin/sdkman-init.sh"
+[[ -d "$HOME/.codeium/windsurf/bin" ]] && path=("$HOME/.codeium/windsurf/bin" $path)
+export BUN_INSTALL="$HOME/.bun"
+[[ -s "$BUN_INSTALL/_bun" ]] && source "$BUN_INSTALL/_bun"
+[[ -d "$BUN_INSTALL/bin" ]] && path=("$BUN_INSTALL/bin" $path)
+path=("$HOME/.local/bin" $path)
+export LANG=ru_RU.UTF-8 LC_ALL=ru_RU.UTF-8 EDITOR=nvim HISTSIZE=25000
+take() { mkdir -p -- "$1" && cd -- "$1"; }
+
+bindkey -e
+bindkey "^P" up-history
+bindkey "^N" down-history
+bindkey "^R" history-incremental-search-backward
+export FZF_DEFAULT_COMMAND='fd --type f --hidden --exclude .git'
+export FZF_CTRL_T_COMMAND="$FZF_DEFAULT_COMMAND"
+export FZF_ALT_C_COMMAND='fd --type d --hidden --exclude .git'
+if [[ -t 0 && -o zle ]] && (( $+commands[fzf] )); then
+  source <(fzf --zsh)
+fi
+if [[ -f "$HOME/.zshrc.local" ]]; then
+  source "$HOME/.zshrc.local"
+fi

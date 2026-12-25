@@ -1,0 +1,5 @@
+.cursor/
+**/.claude/
+**/.mcp.json
+**/.agents
+**/AGENTS.md

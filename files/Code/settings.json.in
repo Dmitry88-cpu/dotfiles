@@ -1,0 +1,29 @@
+{
+  "workbench.colorTheme": "Theme Darker",
+  "files.autoSave": "onFocusChange",
+  "editor.fontSize": 14,
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "editor.formatOnSave": true,
+  "git.confirmSync": false,
+  "explorer.confirmDelete": false,
+  "explorer.confirmDragAndDrop": false,
+  "javascript.updateImportsOnFileMove.enabled": "always",
+
+  "codeium.enableSearch": true,
+  "gitlens.ai.experimental.model": "openai:gpt-4",
+  "typescript.referencesCodeLens.enabled": true,
+  "supermaven.otherWarning": false,
+
+  // vscode-neovim — путь к бинарнику (уже установлен)
+  "vscode-neovim.neovimExecutablePaths.darwin": "@BREW@/bin/nvim",
+
+  // изолируем в отдельный поток
+  "extensions.experimental.affinity": {
+    "asvetliakov.vscode-neovim": 1
+  },
+
+  // insert mode — нативный VSCode без перехвата (главное отличие от vscodevim)
+  "editor.cursorSmoothCaretAnimation": "off",
+  "editor.quickSuggestionsDelay": 300,
+  "editor.wordBasedSuggestions": "off"
+}
